@@ -1,22 +1,6 @@
 ### Hi there 👋
 
-<!--
-**Anay1440/Anay1440** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 <div id="header" align="left">
-  <!-- <img src="https://avatars.githubusercontent.com/u/37909590?s=400&u=ddb3b489d4fd35a31fe5ab62a1afb3204c3ee45e&v=4" width=100px /> -->
   <div id="badges">
     <a href="https://www.linkedin.com/in/anaypatil/">
       <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
@@ -24,9 +8,27 @@ Here are some ideas to get you started:
   </div>
 </div>
 
-### Check out <a href="https://scriptbook.web.app/home">ScriptBook</a>
-<div align="left">
-Scriptbook is a React web application that showcases my codes for exercises in my college lab courses. The application allows users to search for codes by typing the question or by specifying the course, lab number, and question number.
-</div>
-<hr />
-Working on <a href="https://anay1440.github.io/reactwin/">ReactWin</a>
+---
+
+## Featured Projects
+
+### [BillMates](https://billmates.web.app) · [Source](https://github.com/Anay1440/billmates)
+
+An open-source shared expense ledger for friends and groups — record who paid, split costs, see who owes whom, and track repayments from your phone or through a connected AI assistant.
+
+- **Stack:** TypeScript, React, Vite PWA, Tailwind CSS, Firebase (Auth, Firestore, Functions, Hosting), Dexie (IndexedDB), MCP, Vitest, Playwright
+- **Highlights:** Offline-ready mobile-first PWA, deterministic integer-minor-unit ledger math with server-validated transactions and revisions, scoped Model Context Protocol (MCP) integration, and MIT licensed.
+
+### [Copilot API Gateway](https://github.com/Anay1440/copilot-api-gateway)
+
+An open-source VS Code extension that exposes your GitHub Copilot subscription and VS Code language models (`vscode.lm`) as a local HTTP API (`127.0.0.1:4141`), so you can use them directly with CLI tools, SDKs, and coding agents.
+
+- **Compatibility:** OpenAI (`/v1/chat/completions`, `/v1/models`) and Anthropic (`/v1/messages`, `/v1/messages/count_tokens`, `/v1/models`) APIs with SSE streaming and tool/function calling
+- **Highlights:** Works with Claude Code, Cursor, Cline, Roo-Code, Continue.dev, and official SDKs; multi-window leader election with live usage dashboard; strict loopback-only security. Built to be cloned and installed locally (MIT licensed).
+
+---
+
+### Earlier Projects
+
+- [ScriptBook](https://scriptbook.web.app/home) — React web app showcasing solutions to college lab exercises, searchable by question, course, or lab number.
+- [ReactWin](https://anay1440.github.io/reactwin/) — Earlier React experiment.
