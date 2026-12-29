@@ -21,10 +21,10 @@ An open-source shared expense ledger for friends and groups — record who paid,
 
 ### [Copilot API Gateway](https://github.com/Anay1440/copilot-api-gateway)
 
-An open-source VS Code extension that exposes your GitHub Copilot subscription and VS Code language models (`vscode.lm`) as a local HTTP API (`127.0.0.1:4141`), so you can use them directly with CLI tools, SDKs, and coding agents.
+An open-source VS Code extension that exposes your GitHub Copilot subscription and VS Code language models (`vscode.lm`) as a local HTTP API (`127.0.0.1:4141`).
 
-- **Compatibility:** OpenAI (`/v1/chat/completions`, `/v1/models`) and Anthropic (`/v1/messages`, `/v1/messages/count_tokens`, `/v1/models`) APIs with SSE streaming and tool/function calling
-- **Highlights:** Works with Claude Code, Cursor, Cline, Roo-Code, Continue.dev, and official SDKs; multi-window leader election with live usage dashboard; strict loopback-only security. Built to be cloned and installed locally (MIT licensed).
+- **APIs:** OpenAI (`/v1/chat/completions`, `/v1/models`) and Anthropic (`/v1/messages`, `/v1/messages/count_tokens`, `/v1/models`) compatible endpoints with SSE streaming and tool/function calling
+- **Highlights:** Multi-window leader election with live usage dashboard, strict loopback-only security, and MIT licensed (built to be cloned and installed locally).
 
 ---
 
