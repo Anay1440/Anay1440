@@ -1,14 +1,3 @@
-### Hi there 👋
-
-<div id="header" align="left">
-  <div id="badges">
-    <a href="https://www.linkedin.com/in/anaypatil/">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-  </div>
-</div>
-
----
 
 ## Featured Projects
 
